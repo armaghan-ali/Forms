@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="/web-dev.jpeg" alt="logo" width="110" height="90">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="headline-main">
+        <h1 class="headline-title">About Image</h1>
+      
+        <div class="headline">
+          <div class="intro"> 
+            <p>
+              Offering <mark>secure</mark> and <mark>scalable</mark> data 
+              <sub>storage</sub> solutions</p><p>for web and <sup>enterprise</sup> applications.
+            </p>
+            <p>
+              
+                I provide database <strong><i>normalization, indexing,</i> </strong> <small>and </small>backup strategies <small> keep your </small> data <em><b>clean</b></em> and  <em><b>safe</b></em>.
+             
+            </p>
+          </div>
+      
+          <div class="img-area">
+            <img src="/web-dev1.jpeg" alt="developer" width="370" height="300">
+          </div>
+        </div>
+      </div>
+         <div class="form-main">
+            <h2>Internship Registration Form</h2>
+            <form>
+                <label for="name">Name </label>
+                <input type="text" id="name" name="name" required> 
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" placeholder="29-07-2006" required>
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male" >Male</option>
+                <option value="Female" >Female</option>
+            </select>
+                 <label for="lang">languages</label>
+                <select id="lang" name="lang" >
+                <option value="">select languages</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSSS</option>
+                <option value="JS">JS</option>
+                <option value="REACT">REACT</option>
+                </select>
+             <label for="email">email</label>
+             <input type="email" id="email" name="email" placeholder="Myform@gmail.com" required>
+             <button type="submit" class="submit-btn">Submit</button>
+                
+            </form>
+         </div>
+         <footer>
+            <div class="footer-container">
+                <div class="footer-img">
+                   <img src="web-dev.jpeg" alt="logo1" width="110px" height="90px">
+                   </div>
+                   <div class="footer-text">
+                    <p>Email: MyHTML@gmail.com | Phone: +92-300-1231122</p>
+                   </div>
+                   <div class="social-icons">
+                    <a href="https://www.instagram.com/yourprofile" target="_blank">
+                      <img src="/insta.jpeg" alt="Instagram" width="25px">
+                    </a>
+                    <a href="https://www.facebook.com/yourprofile" target="_blank">
+                      <img src="/fb.png" alt="Facebook" width="25px">
+                    </a>
+                    <a href="https://www.twitter.com/yourprofile" target="_blank">
+                      <img src="/twitter.jpeg" alt="Twitter" width="25px">
+                    </a>
+                  </div>
+                </div>
+                <div class="f-copy"> 
+                  <p>© MyHTML All rights reserved.</p>
+                </div>
+
+         </footer>
+</body>
+</html>
